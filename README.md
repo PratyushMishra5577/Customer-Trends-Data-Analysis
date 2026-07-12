@@ -48,6 +48,7 @@ The dataset contains customer shopping information, including:
 ---
 
 ![image alt](https://github.com/PratyushMishra5577/Customer-Trends-Data-Analysis/blob/2cb75b42867f407771674a18dd9457ab1d074476/Screenshot%202026-07-12%20115303.png)
+![image alt](https://github.com/PratyushMishra5577/Customer-Trends-Data-Analysis/blob/7fd057c700b0c777492c1f08820fff44ffd29f71/Screenshot%202026-07-12%20115326.png)
 
 ## 📊 Project Workflow
 

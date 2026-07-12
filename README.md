@@ -1,5 +1,7 @@
 # Customer Trends Data Analysis
 
+![image alt](https://github.com/PratyushMishra5577/Customer-Trends-Data-Analysis/blob/e782ee4e4d087c71685969a8dfcd9a523bfe2a2b/Screenshot%202026-07-12%20114842.png)
+
 ## 📌 Project Overview
 
 Customer Trends Data Analysis is a data analytics project focused on understanding customer shopping behavior and identifying patterns that can help businesses make data-driven decisions. The project uses Python, SQL, and Power BI to analyze customer demographics, purchasing habits, and spending trends.
